@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manos Unidas Greetings</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fdf6ec;
+      color: #4a3c2a;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #d94f4f;
+      color: white;
+      text-align: center;
+      padding: 1.5em 0;
+    }
+    nav {
+      background-color: #f2d16b;
+      display: flex;
+      justify-content: center;
+      gap: 1.5em;
+      padding: 1em;
+    }
+    nav a {
+      color: #4a3c2a;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 2em;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #d94f4f;
+    }
+    footer {
+      background-color: #4a3c2a;
+      color: white;
+      text-align: center;
+      padding: 1em 0;
+      font-size: 0.9em;
+    }
+    .product {
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 1em;
+      margin: 1em 0;
+      background-color: #fff;
+    }
+    .product img {
+      width: 100%;
+      border-radius: 6px;
+    }
+    .rating {
+      color: #f2b01e;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Manos Unidas Greetings</h1>
+    <p>Spreading Love & Giving Hope Through Every Card</p>
+  </header>
+
+  <nav>
+    <a href="#about">About Us</a>
+    <a href="#shop">Shop</a>
+    <a href="#policies">Store Policies</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Manos Unidas Greetings was founded with a simple idea: A card can change a life. We create bilingual, heartfelt cards that bring joy and comfort while supporting communities in need. 80% of proceeds go directly to charitable foundations in Puerto Rico, Colombia, and beyond.</p>
+  </section>
+
+  <section id="shop">
+    <h2>Our Cards</h2>
+    <div class="product">
+      <img src="luz_de_navidad.jpg" alt="Luz de Navidad Card">
+      <h3>Luz de Navidad — $7.50</h3>
+      <p>Festive bilingual holiday card. Supports water relief in Puerto Rico.</p>
+      <p class="rating">⭐⭐⭐⭐☆ (4.8/5)</p>
+    </div>
+    <div class="product">
+      <img src="corazon_de_cumpleanos.jpg" alt="Corazón de Cumpleaños Card">
+      <h3>Corazón de Cumpleaños — $6.00</h3>
+      <p>Cheerful birthday card. Printed on recycled paper.</p>
+      <p class="rating">⭐⭐⭐⭐⭐ (5/5)</p>
+    </div>
+    <div class="product">
+      <img src="manos_unidas_por_colombia.jpg" alt="Manos Unidas por Colombia Card">
+      <h3>Manos Unidas por Colombia — $8.50</h3>
+      <p>Charity support card. Aids communities in Colombia.</p>
+      <p class="rating">⭐⭐⭐⭐☆ (4.7/5)</p>
+    </div>
+    <p><em>This is a demo site — purchases are not available.</em></p>
+  </section>
+
+  <section id="policies">
+    <h2>Store Policies</h2>
+    <ul>
+      <li><strong>Purchases:</strong> Secure payments with major credit cards & digital wallets. 80% of proceeds support community programs.</li>
+      <li><strong>Returns & Exchanges:</strong> Contact us within 14 days for damaged or incorrect items. Custom cards are non-returnable.</li>
+      <li><strong>Shipping:</strong> Orders ship in 2–3 business days. U.S. delivery 5–7 days; international varies.</li>
+      <li><strong>Privacy & Security:</strong> Your data is protected and never shared with third parties.</li>
+      <li><strong>Customer Support:</strong> Email support@manosunidasgreetings.com or call 1‑800‑555‑0199 (Mon–Fri, 9 AM–5 PM EST).</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>We’d love to hear from you! Reach out via email or phone for inquiries, collaborations, or feedback.</p>
+    <p>Email: <a href="mailto:support@manosunidasgreetings.com">support@manosunidasgreetings.com</a></p>
+    <p>Phone: <a href="tel:1-800-555-0199">1‑800‑555‑0199</a></p>
+  </section>
+
+  <footer>
+    <p>Gracias de Corazón — Thank you from the heart.</p>
+    <p>© 2026 Manos Unidas Greetings | Demo Website — No Purchases</p>
+  </footer>
+</body>
+</html>
+<img src="homepage.jpg" alt="Homepage">
+<img src="about_us.jpg" alt="About Us">
+<img src="product_listing.jpg" alt="Product Listing">
+<img src="store_policies.jpg" alt="Store Policies">
+
